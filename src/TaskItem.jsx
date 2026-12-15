@@ -4,6 +4,8 @@ function Task(props){
     
         <div>
             <p>{props.title}</p>
+            {//the rest of the props plus the buttons
+            }
         </div>
     )
 }
